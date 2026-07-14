@@ -1,0 +1,18 @@
+{
+  "name": "roster-api",
+  "version": "2.0.0",
+  "description": "University Course Management Roster API with MongoDB (Week 2 assignment)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Elijah De La Cruz Garcia",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^8.0.0"
+  }
+}
